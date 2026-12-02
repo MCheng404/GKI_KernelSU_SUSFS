@@ -145,13 +145,13 @@ r133–r135 的失败与 CPU 调度无关：
 | `Image-r138-bore-kabi` | 40,774,144 | `7b5555cf28a886e783ee9257b43361ab99f2008f0d9c2d919bee9e8ca864fcc9` |
 | `r138-bore-kabi-boot.img` | 40,779,776 | `fdf5d949ed9fa7c1c612b1cfe61e9f3c546a7db1c7bbf7319cfbc3945f841279` |
 
-补丁：`kernel_patches/bore-5.7.3-android15-6.6-r138.patch`（11 个文件，含新增 `kernel/sched/bore.c`、`include/linux/sched/bore.h`）。
+补丁：`docs/patches/bore-5.7.3-android15-6.6-r138.patch`（11 个文件，含新增 `kernel/sched/bore.c`、`include/linux/sched/bore.h`）。
 
 ---
 
 ## 七、复现步骤
 
-1. 同步 AOSP `android15-6.6` common 树，应用 `kernel_patches/bore-5.7.3-android15-6.6-r138.patch`。
+1. 同步 AOSP `android15-6.6` common 树，应用 `docs/patches/bore-5.7.3-android15-6.6-r138.patch`。
 2. 用 `arch/arm64/configs/ksu-memcomp.fragment` 作为基线，追加：
 
    ```text
